@@ -4,4 +4,7 @@ If you try to trick the interpreter by ending the program with "0 END" it'll sti
 
 # Examples
 
-`10 END`
+`''basic
+10 
+END
+```
