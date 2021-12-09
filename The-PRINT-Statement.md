@@ -4,7 +4,7 @@ Note that the whitespace between the word "PRINT" and the first parameter is req
 
 Semicolons in the print list are used to concatenate text together.  Commas will move the cursor to the next column.  The terminal is split into 5 columns (# columns will likely be made configurable), with an assumed terminal width of 80 (also will probably become configurable).
 
-The TAB statement is used to move the cursor to a specific column, and is addressed in a separate article.
+The TAB function is used to move the cursor to a specific column, and is addressed in a separate article.
 
 # Examples
 
