@@ -1,1 +1,1 @@
-In BASIC-55 you can only have 1 statement per line, and everything must be upper-case.
+In BASIC-55 you can only have 1 statement per line, and *EVERYTHING MUST BE UPPER-CASE*.
