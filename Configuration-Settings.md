@@ -19,4 +19,4 @@ There is an appsettings.json file included along with the executable.  You can u
 }
 ```
 
-The values included are the defaults for the language specification, and will be assigned automatically if the configuration value is missing.
+The values included are the defaults for the language specification.  The can be overridden, but and will be assigned automatically to these values if the configuration value is missing.
