@@ -16,6 +16,12 @@ There is an appsettings.json file included along with the executable.  You can u
 
 	// The total number of digits allowed in a line number.
 	"maxLineNumberDigits": 4
+
+	// The number of significant decimal digits printed in numeric representations.
+	"significanceWidth": 6,
+
+	// The number of digits printed in the exrad component of a numeric representation.
+	"exradWidth": 2
 }
 ```
 
