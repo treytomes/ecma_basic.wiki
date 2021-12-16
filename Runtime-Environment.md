@@ -19,3 +19,11 @@ An error will be printed if the current program does not define LINE NUMBER.
 # CONTINUE
 
 Continue running on the next line after the last STOP.
+
+# LIST {START}{-}{END}
+
+* Use `LIST` to list out the entire contents of your program.
+* `LIST [START]` will list out only the given line number.
+* `LIST [START]-` will list out the entire program starting at the given line number.
+* `LIST -[END]` will list out the entire program through the line number given.
+* `LIST [START]-[END]` will list out all of the program lines between the 2 end points, inclusive.
