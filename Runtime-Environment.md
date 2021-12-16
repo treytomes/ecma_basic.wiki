@@ -11,11 +11,11 @@ Wipe out the current program and any variables.
 Load a BASIC program file the given FILE PATH.
 An error will be printed if the file path doesn't exist.
 
-* RUN {LINE NUMBER}
+# RUN {LINE NUMBER}
 
 Run the currently loaded program, starting either from program start or the optional line number.
 An error will be printed if the current program does not define LINE NUMBER.
 
-* CONTINUE
+# CONTINUE
 
 Continue running on the next line after the last STOP.
