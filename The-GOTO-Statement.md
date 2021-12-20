@@ -4,7 +4,7 @@
 
 The line # listed here will be the next statement executed by the interpreter.
 
-This statement contains the first major "enhancement" to the standard:  Rather than accepting just a line number, you can use any numerical expression as a parameter.
+This statement contains the first major "enhancement" to the standard:  rather than accepting just a line number, you can use any numerical expression as a parameter.
 
 e.g.
 
