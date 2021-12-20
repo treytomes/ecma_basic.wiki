@@ -14,3 +14,6 @@ e.g.
 30 GOTO A0
 1234 GOTO 10
 ```
+
+I call this an "enhancement" rather than a deviation as any standard-conforming program should still execute as normal in this environment.
+
