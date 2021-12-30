@@ -15,4 +15,4 @@ e.g.
 1000 END
 ```
 
-The output of this program would be "234".
+The output of this program would be " 2  3  4 ".
