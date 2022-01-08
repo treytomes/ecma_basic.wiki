@@ -1,5 +1,5 @@
 ```basic
-10 GOTO <line #>
+10 GOTO [line #]
 ```
 
 The line # listed here will be the next statement executed by the interpreter.
